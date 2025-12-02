@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="filters">
+    <button onclick="filterGallery('all')">All</button>
+    <button onclick="filterGallery('sandwich')">Sandwiches</button>
+    <button onclick="filterGallery('three')">Three Layered Pizzas</button>
+    <button onclick="filterGallery('signature')">Signature Pizzas</button>
+  </div>
+
+  <div class="gallery" id="gallery">
+    <!-- Sandwiches -->
+    <img src="images/Sandwiches/FajitaSandwich.png" class="item sandwich" onclick="openFullImg(this.src)">
+    <img src="images/Sandwiches/ThreeLayeredSandwich.png" class="item sandwich" onclick="openFullImg(this.src)">
+
+    <!-- Three Layered Pizzas -->
+    <img src="images/ThreeLayered/ThreeLayeredChickenMax.png" class="item three" onclick="openFullImg(this.src)">
+    <img src="images/ThreeLayered/ThreeLayeredCreamyTikka.png" class="item three" onclick="openFullImg(this.src)">
+    <img src="images/ThreeLayered/ThreeLayeredDynamiteChicken.png" class="item three" onclick="openFullImg(this.src)">
+    <img src="images/ThreeLayered/ThreeLayeredRanch.png" class="item three" onclick="openFullImg(this.src)">
+
+    <!-- Signature Pizzas -->
+    <img src="images/SignaturePizzas/FieryKorean.png" class="item signature" onclick="openFullImg(this.src)">
+    <img src="images/SignaturePizzas/PakistaniChaska.png" class="item signature" onclick="openFullImg(this.src)">
+    <img src="images/SignaturePizzas/PeriPeri.png" class="item signature" onclick="openFullImg(this.src)">
+</div>
+
+  <!-- Fullscreen Display -->
+  <div id="fullImgBox">
+    <span id="closeBtn" onclick="closeFullImg()">×</span>
+    <img id="fullImg" src="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
